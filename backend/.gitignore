@@ -1,0 +1,48 @@
+# =========================
+# PYTHON
+# =========================
+backend/.venv/
+backend/__pycache__/
+*.pyc
+*.pyo
+
+# Cache
+backend/cache/
+
+# Dataset
+backend/data/
+
+# Large models
+backend/models/*.pkl
+backend/models/*.joblib
+backend/models/*.bin
+backend/models/*.pt
+backend/models/*.h5
+
+# Environment vars
+.env
+
+# =========================
+# NODE / REACT
+# =========================
+frontend/node_modules/
+
+# Build folders
+frontend/build/
+frontend/dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# VS CODE
+# =========================
+.vscode/
+
+# =========================
+# SYSTEM FILES
+# =========================
+.DS_Store
+Thumbs.db

@@ -1,0 +1,41 @@
+# =========================
+# PYTHON
+# =========================
+backend/.venv/
+backend/__pycache__/
+backend/cache/
+backend/data/
+
+*.pyc
+*.pyo
+
+# ML Models
+backend/models/*.pkl
+backend/models/*.joblib
+backend/models/*.bin
+backend/models/*.pt
+backend/models/*.h5
+
+# =========================
+# NODE / REACT
+# =========================
+frontend/node_modules/
+
+frontend/build/
+frontend/dist/
+
+# =========================
+# ENV
+# =========================
+.env
+
+# =========================
+# VS CODE
+# =========================
+.vscode/
+
+# =========================
+# SYSTEM
+# =========================
+.DS_Store
+Thumbs.db
